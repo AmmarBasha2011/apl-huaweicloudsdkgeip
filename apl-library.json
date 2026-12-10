@@ -3,7 +3,7 @@
  "package": "huaweicloudsdkgeip",
  "version": "1.0.0",
  "title": "مكتبة huaweicloudsdkgeip للغة APL",
- "description": "مكتبة huaweicloudsdkgeip للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkgeip.",
+ "description": "إدارة عناوين IP العامة العالمية من هواوي بأسماء عربية: إضافة الوسوم وتحديثها.",
  "entry": "huaweicloudsdkgeip_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
